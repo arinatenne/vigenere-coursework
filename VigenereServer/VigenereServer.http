@@ -1,0 +1,6 @@
+@VigenereServer_HostAddress = http://localhost:5112
+
+GET {{VigenereServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

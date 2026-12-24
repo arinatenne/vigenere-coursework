@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VigenereClient/VigenereClient.csproj" />
+  <Project Path="VigenereServer/VigenereServer.csproj" />
+</Solution>
